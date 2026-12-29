@@ -49,7 +49,7 @@ const ProductCard = ({ data }) => {
           alt={data.title}
           className="h-full w-full object-contain transition-transform duration-500 group-hover:scale-110"
         />
-      </div>
+      </div>  
 
       {/* Product Information */}
       <div className="flex flex-1 flex-col p-4">
