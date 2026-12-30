@@ -5,8 +5,7 @@ import ProductGrid from "../Components/ProductGrid";
 
 const Category = () => {
   const { slug } = useParams();
-
-
+  
   return (
     <div>
       <Navbar />

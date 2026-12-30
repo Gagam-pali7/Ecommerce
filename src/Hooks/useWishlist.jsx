@@ -6,18 +6,18 @@ const useWishlist = (productData) =>{
 
     const wishlistData = useSelector((store)=> store.product.wishlist) 
     const dispatch = useDispatch();
-    const isProductInCart = wishlistData[productData?.id] ? true : false;
+    const isProductInWishlist = wishlistData[productData?.id] ? true : false;
 
     function handleWishlist(){
 
-        if(isProductInCart){
+        if(isProductInWishlist){
             dispatch(removeFromWishlist(productData?.id))
         }else{
             dispatch(addToWishlist(productData))
         }
     }
 
-    return {isProductInCart , handleWishlist}
+    return {isProductInWishlist , handleWishlist}
 }
 
 export default useWishlist

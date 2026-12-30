@@ -2,7 +2,7 @@ import { createSlice } from '@reduxjs/toolkit'
 import Wishlist from '../Icons/Wishlist';
 let initialState = {
     cart: {},
-    wishlist:{}
+    wishlist:{},
 }
 
 export const productSlice = createSlice({

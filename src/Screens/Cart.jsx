@@ -38,7 +38,7 @@ const Cart = () => {
 
           <EmptyState 
           heading={"You cart is empty!"}
-          subHeading={"Looks like you haven't added anything to your cart yet. Explore our collection and find something you'll love."}/>
+          subHeading={"Looks like you haven't added anything to your cart yet.  Explore our collection and find something you'll love."}/>
         ) : (
 
           /* Cart Layout */

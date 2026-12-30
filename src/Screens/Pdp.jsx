@@ -1,6 +1,8 @@
+// add Productgrid at end of pdp
+
 import React, { useState, useEffect, useContext, useDebugValue } from "react";
 import Navbar from "../Components/Navbar";
-import { useNavigate, useParams } from "react-router-dom";
+import { useParams } from "react-router-dom";
 import PdpSkeleton from "../SkeletonUI/PdpSkeleton";
 import Cart from "../Icons/Cart";
 import Wishlist from "../Icons/Wishlist";
@@ -197,7 +199,12 @@ const Pdp = () => {
                     {isProductInCart ? "Remove from Cart" : "Add to Cart"}
                   </button>
 
-                  <button className="flex items-center justify-center gap-2 rounded-xl bg-red-500 px-5 py-4 text-sm font-semibold text-white transition hover:bg-pink-600">
+                  <button 
+                  onClick={(event)=>{
+                    event.stopPropagation()
+                    handleWishlist()
+                  }}
+                  className={`flex items-center justify-center gap-2 rounded-xl ${isProductInWishlist ? "bg-red-500" : "bg-black"} px-5 py-4 text-sm font-semibold text-white transition hover:bg-pink-600`}>
                     <Wishlist />
                     {isProductInWishlist ? "Remove from wishlist" : "Add to wishlist"}
                   </button>

@@ -1,3 +1,7 @@
+// pdp pa images ka caroudel banana ha 
+// upar ek ... init onClick about product open honaChaia
+
+
 import { useState, useEffect, useRef } from "react";
 import Image1 from "../Assets/Image1.webp";
 import Image2 from "../Assets/Image2.webp";
