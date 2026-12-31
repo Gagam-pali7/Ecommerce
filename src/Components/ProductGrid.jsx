@@ -8,6 +8,7 @@ const ProductGrid = ({ slug }) => {
   const [productData, setProductData] = useState([]);
   const [loading, setLoading] = useState(true);
   const { isLightTheme, toggleTheme } = useContext(ThemeContext);
+  // const [currentSlug , setCurrentSlug] = useState(null);
 
   async function getData() {
     try {

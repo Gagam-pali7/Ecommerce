@@ -10,6 +10,7 @@ import PdpReviews from "../Components/PdpReviews";
 import { ThemeContext } from "../ThemeContext/Theme";
 import useCart from "../Hooks/useCart";
 import useWishlist from "../Hooks/useWishlist";
+import ProductGrid from "../Components/ProductGrid";
 
 const Pdp = () => {
   const [productData, setProductData] = useState(null);
@@ -19,8 +20,6 @@ const Pdp = () => {
   const { id } = useParams();
   const {isProductInCart , handleCart} = useCart(productData)
   const {isProductInWishlist , handleWishlist} = useWishlist(productData)
-
-  
 
   async function getData() {
     try {
@@ -38,6 +37,7 @@ const Pdp = () => {
 
   useEffect(function () {
     getData();
+    console.log(productData?.category)
   }, [id]);
 
   return (
@@ -64,7 +64,7 @@ const Pdp = () => {
             <div className="grid grid-cols-1 gap-10 lg:grid-cols-2">
               {/* LEFT - Product Image */}
               <div className="space-y-4">
-                <div className="relative flex h-[350px] items-center justify-center overflow-hidden rounded-2xl bg-white p-8 sm:h-[500px]">
+                <div className="relative flex h-87.5 items-center justify-center overflow-hidden rounded-2xl bg-white p-8 sm:h-125">
                   <span className="absolute left-5 top-5 rounded-lg bg-red-500 px-3 py-1.5 text-sm font-bold text-white">
                     {Math.round(productData?.discountPercentage)}% OFF
                   </span>
@@ -293,6 +293,10 @@ const Pdp = () => {
           </div>
         </section>
       )}
+
+      <div>
+        <ProductGrid slug={productData?.category}/>
+      </div>
     </div>
   );
 };

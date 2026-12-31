@@ -14,6 +14,7 @@ const ChipsNavigation = () => {
       let apidata = await fetch(getApi());
       let data = await apidata.json();
       setCategoryData(data);
+      
     } catch (err) {
       console.log(err);
     } finally {
