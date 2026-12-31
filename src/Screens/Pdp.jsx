@@ -293,10 +293,6 @@ const Pdp = () => {
           </div>
         </section>
       )}
-
-      <div>
-        <ProductGrid slug={productData?.category}/>
-      </div>
     </div>
   );
 };
